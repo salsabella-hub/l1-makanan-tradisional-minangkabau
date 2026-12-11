@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+:root {
+  --color-hitam: #1f1512;
+  --color-merah: #a4161a;
+  --color-emas: #f2b134;
+  --color-santan: #fbf3e4;
+}
+ 
+body {
+  background: var(--color-santan);
+  color: var(--color-hitam);
+}
+ 
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
